@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# venv
+.venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit secrets（不要上傳！）
+.streamlit/secrets.toml
+
+# 其他常見環境檔
+.env
